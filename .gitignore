@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# 本地敏感配置（不要提交）
+config.py
+
+# 运行时状态与日志
+last_location.json
+*.log

@@ -1,0 +1,30 @@
+# ============================================================
+#  配置文件 — 填好后不需要改主脚本
+# ============================================================
+
+# iCloud 账号（你对象的账号，或者你们共享同一个 Family 的账号）
+# 建议用 App-Specific Password，不要直接用主密码
+# 申请地址：https://appleid.apple.com → 安全 → App 专用密码
+ICLOUD_USERNAME = "your_icloud_email@example.com"
+ICLOUD_PASSWORD = "your_app_specific_password"
+
+# 要追踪的联系人名字（Find My 里显示的名字，支持部分匹配）
+TARGET_NAME = "要追踪的设备名或关键词"
+
+# Discord Webhook URL
+# 创建方式：Discord 频道设置 → 整合 → Webhook → 新建 Webhook → 复制 URL
+DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/xxx/yyy"
+
+# 高德地图 Web 服务 Key（逆地理 + 周边 POI）
+# 申请地址：https://lbs.amap.com/
+# 不填则自动回退到 OpenStreetMap
+AMAP_KEY = ""
+
+# 轮询间隔（秒），建议 300（5分钟）
+POLL_INTERVAL = 60
+
+# 触发通知的最小移动距离（米）
+MIN_MOVE_METERS = 100
+
+# 状态文件路径（存上次位置，重启后不丢失）
+STATE_FILE = "last_location.json"
